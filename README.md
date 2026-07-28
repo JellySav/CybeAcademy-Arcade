@@ -1,6 +1,6 @@
-# Cyber-Learning Arcade
+# CyberAcademy-Arcade
 
-**Cyber-Learning Arcade** es un repositorio, de tipo una suite de juegos interactivos y simuladores visuales en 2D desarrollados en Python y Pygame. Está diseñada para enseñar conceptos fundamentales de **Ciberseguridad, Inteligencia Artificial, Redes de Computadores e Infraestructura Crítica IoT** mediante mecánicas de juego en tiempo real.
+**CyberAcademy-Arcade** es un repositorio, de tipo una suite de juegos interactivos y simuladores visuales en 2D desarrollados en Python y Pygame. Está diseñada para enseñar conceptos fundamentales de **Ciberseguridad, Inteligencia Artificial, Redes de Computadores e Infraestructura Crítica IoT** mediante mecánicas de juego en tiempo real.
 
 Nota. Espero poder actualizarlo con algunos mas mini juegos para poder continuar aprendiendo sobre distintos conceptos fundamentales de tech. 
 
@@ -24,7 +24,7 @@ El proyecto cuenta con 4 módulos educativos principales accesibles desde un men
 
 ### 2. Clonar el Repositorio
 ```bash
-git clone [https://github.com/tu-usuario/cyber-learning-arcade.git](https://github.com/tu-usuario/cyber-learning-arcade.git)
+git clone [https://github.com/tu-usuario/cyberAcademy-arcade.git](https://github.com/tu-usuario/cyberAcademy-arcade.git)
 cd cyber-learning-arcade
 ```
 
@@ -47,24 +47,24 @@ pip install -r requirements.txt
 ## Estructura del Repositorio
 El proyecto utiliza una arquitectura modular donde el motor de interfaz (core) se comparte entre todos los juegos:
 
-cyber-learning-arcade/
-│
+```text
+cyberAcademy-arcade/
 ├── main.py                  # Launcher unificado del arcade (Menú de selección)
 ├── requirements.txt         # Lista de dependencias (Pygame, NumPy, Matplotlib)
 ├── README.md                # Documentación principal
 │
 ├── core/                    # Engine Base (Componentes reutilizables)
-│   ├── __init__.py
+│   ├── __init__.py          # Módulo de inicialización Python
 │   ├── network_node.py      # Abstracción de Nodos de Red / Neuronas / Servidores
 │   └── visual_terminal.py   # Consola Hacker / Visualizador de logs CLI
 │
 └── modules/                 # Módulos de juegos educativos
-    ├── __init__.py
+    ├── __init__.py          # Módulo de inicialización Python
     ├── red_vs_blue.py       # Simulación de Firewall & IDS
     ├── neuro_architect.py   # Simulador de Perceptrón / Redes Neuronales
     ├── packet_route.py      # Simulador de Enrutamiento IP & VLANs
     └── iot_grid_defend.py   # Simulación de Botnets en Redes IoT / SCADA
-
+```
 
 
 ## Cómo Ejecutar
@@ -75,9 +75,11 @@ python main.py
 ```
 
 ### Controles Generales en el Launcher
-*Flecha Arriba / Abajo: Navegar entre las opciones del menú.
-*Enter: Seleccionar e iniciar un módulo.
-*ESC: Salir del módulo actual y regresar al menú principal.
+Flecha Arriba / Abajo: Navegar entre las opciones del menú.
+
+Enter: Seleccionar e iniciar un módulo.
+
+ESC: Salir del módulo actual y regresar al menú principal.
 
 ## Descripción Detallada de Módulos
 1. 🛡️ Red Vs Blue
