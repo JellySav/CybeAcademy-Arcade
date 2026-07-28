@@ -31,7 +31,7 @@ class CyberArcadeLauncher:
             ("🛡️ Red Vs Blue (Ciberseguridad)", self.start_red_vs_blue),
             ("🧠 NeuroArchitect (Redes Neuronales / IA)", self.start_neuro_architect),
             ("🌐 PacketRoute (Redes & Enrutamiento)", self.start_packet_route),
-            ("📡 IoT GridDefend (Sistemas IoT & Botnets)", self.start_placeholder),
+            ("📡 IoT GridDefend (Sistemas IoT & Botnets)", self.start_iot_grid_defend),
             ("❌ Salir", self.exit_app)
         ]
         self.selected_index = 0
