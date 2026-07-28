@@ -4,6 +4,7 @@ import sys
 # Importación de los módulos educativos
 from modules.red_vs_blue import run_red_vs_blue
 from modules.neuro_architect import run_neuro_architect
+from modules.packet_route import run_packet_route
 
 WIDTH, HEIGHT = 800, 600
 FPS = 60
@@ -28,7 +29,7 @@ class CyberArcadeLauncher:
         self.options = [
             ("🛡️ Red Vs Blue (Ciberseguridad)", self.start_red_vs_blue),
             ("🧠 NeuroArchitect (Redes Neuronales / IA)", self.start_neuro_architect),
-            ("🌐 PacketRoute (Redes & Enrutamiento)", self.start_placeholder),
+            ("🌐 PacketRoute (Redes & Enrutamiento)", self.start_packet_route),),
             ("📡 IoT GridDefend (Sistemas IoT & Botnets)", self.start_placeholder),
             ("❌ Salir", self.exit_app)
         ]
@@ -39,6 +40,9 @@ class CyberArcadeLauncher:
 
     def start_neuro_architect(self):
         return run_neuro_architect(self.screen, self.clock)
+
+    def start_packet_route(self):
+        return run_packet_route(self.screen, self.clock)
 
     def start_placeholder(self):
         print("Módulo en desarrollo...")
