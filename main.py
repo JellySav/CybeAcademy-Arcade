@@ -5,6 +5,7 @@ import sys
 from modules.red_vs_blue import run_red_vs_blue
 from modules.neuro_architect import run_neuro_architect
 from modules.packet_route import run_packet_route
+from modules.iot_grid_defend import run_iot_grid_defend
 
 WIDTH, HEIGHT = 800, 600
 FPS = 60
@@ -44,6 +45,10 @@ class CyberArcadeLauncher:
     def start_packet_route(self):
         return run_packet_route(self.screen, self.clock)
 
+    def start_iot_grid_defend(self):
+        return run_iot_grid_defend(self.screen, self.clock)
+
+    # Formato base para juegos en desarrollo por el momento -> 2
     def start_placeholder(self):
         print("Módulo en desarrollo...")
         return "MENU"
